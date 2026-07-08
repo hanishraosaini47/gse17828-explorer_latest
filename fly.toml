@@ -17,10 +17,5 @@ primary_region = "sjc"
   min_machines_running = 0
 
 [[vm]]
-<<<<<<< HEAD
-  size = "shared-cpu-1x"
-  memory = "512mb"
-=======
   size = 'shared-cpu-1x'
   memory = '512mb'
->>>>>>> 2685d270aee913804f92ab9f4ca25da84cdbedde
