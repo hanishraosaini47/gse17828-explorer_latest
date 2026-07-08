@@ -18,8 +18,4 @@ primary_region = 'sjc'
 
 [[vm]]
   size = 'shared-cpu-1x'
-<<<<<<< HEAD
   memory = '512mb'
-=======
-  memory = '512mb'
->>>>>>> Fix Fly deployment configuration
