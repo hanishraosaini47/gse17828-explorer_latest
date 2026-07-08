@@ -1,0 +1,109 @@
+@import "@fontsource/space-grotesk/400.css";
+@import "@fontsource/space-grotesk/500.css";
+@import "@fontsource/space-grotesk/600.css";
+@import "@fontsource/space-grotesk/700.css";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/jetbrains-mono/400.css";
+@import "@fontsource/jetbrains-mono/500.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-ink-900 text-mist-100 font-body antialiased;
+    background-image:
+      radial-gradient(
+        circle at 12% -5%,
+        rgba(62, 224, 214, 0.07),
+        transparent 38%
+      ),
+      radial-gradient(
+        circle at 88% 8%,
+        rgba(245, 171, 76, 0.055),
+        transparent 42%
+      );
+    background-attachment: fixed;
+    position: relative;
+  }
+  /* Ultra-subtle film grain so large dark fields don't read as flat digital color */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 0;
+    pointer-events: none;
+    opacity: 0.035;
+    background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='120' height='120'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  }
+  #root {
+    position: relative;
+    z-index: 1;
+  }
+  ::selection {
+    @apply bg-signal/30 text-mist-100;
+  }
+}
+
+@layer components {
+  .panel {
+    @apply bg-ink-800/80 border border-ink-600 rounded-xl backdrop-blur-sm shadow-panel;
+  }
+  .eyebrow {
+    @apply font-mono text-[11px] tracking-[0.22em] uppercase text-mist-500;
+  }
+  .hairline {
+    @apply border-t border-ink-600;
+  }
+  .glow-ring-down {
+    @apply shadow-glow-down transition-shadow duration-300;
+  }
+  .glow-ring-up {
+    @apply shadow-glow-up transition-shadow duration-300;
+  }
+  .fade-in {
+    animation: fadeInRise 320ms ease-out both;
+  }
+}
+
+@keyframes fadeInRise {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Respect reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Thin custom scrollbar to match the instrument feel */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0b0f14;
+}
+::-webkit-scrollbar-thumb {
+  background: #22303c;
+  border-radius: 6px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #33475a;
+}

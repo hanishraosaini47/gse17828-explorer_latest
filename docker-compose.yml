@@ -1,0 +1,9 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      # Persist the ingested SQLite DB across restarts (optional).
+      - ./data:/app/data
+    restart: unless-stopped

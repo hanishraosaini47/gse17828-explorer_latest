@@ -1,0 +1,20 @@
+{
+  "TP53": {"pdb_id": "1TUP", "label": "p53 DNA-binding domain bound to DNA"},
+  "MYC": {"pdb_id": "1NKP", "label": "Myc-Max transcription factor complex"},
+  "BRCA1": {"pdb_id": "1JM7", "label": "BRCA1 BRCT repeat domain"},
+  "RAD51": {"pdb_id": "1N0W", "label": "RAD51 recombinase filament"},
+  "EGFR": {"pdb_id": "1M17", "label": "EGFR kinase domain"},
+  "CASP3": {"pdb_id": "1CP3", "label": "Caspase-3, active apoptosis enzyme"},
+  "BAX": {"pdb_id": "1F16", "label": "BAX, pro-apoptotic regulator"},
+  "BCL2": {"pdb_id": "1G5M", "label": "BCL-2, anti-apoptotic regulator"},
+  "CDK2": {"pdb_id": "1HCL", "label": "Cyclin-dependent kinase 2"},
+  "PCNA": {"pdb_id": "1AXC", "label": "PCNA sliding clamp, DNA replication"},
+  "CCNB1": {"pdb_id": "2B9R", "label": "Cyclin B1 - CDK1 complex"},
+  "SKP2": {"pdb_id": "2AST", "label": "SKP2, cell-cycle ubiquitin ligase"},
+  "CHEK1": {"pdb_id": "2C3K", "label": "Checkpoint kinase 1"},
+  "ATM": {"pdb_id": "5NP0", "label": "ATM kinase, DNA-damage sensor"},
+  "FAS": {"pdb_id": "3TJE", "label": "FAS death receptor"},
+  "MDM2": {"pdb_id": "1YCR", "label": "MDM2, p53 regulator"},
+  "RB1": {"pdb_id": "1GUX", "label": "Retinoblastoma protein pocket domain"},
+  "E2F1": {"pdb_id": "1CF7", "label": "E2F1 - DP1 DNA-binding complex"}
+}
